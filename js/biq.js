@@ -322,6 +322,7 @@
     dawn: "dawn.png",
     "delivery-hero": "delivery-hero.svg",
     gitlab: "gitlab.svg",
+    medtronic: "medtronic.svg",
     toyota: "toyota.svg"
   };
 

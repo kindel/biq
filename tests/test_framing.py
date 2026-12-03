@@ -32,7 +32,7 @@ class FramingTest(unittest.TestCase):
         self.assertIn('e.key === "Home"', js)
         self.assertIn('source: "picker"', js)
         self.assertIn('track("biq_company"', js)
-        for logo in ["amazon", "arm", "blue-origin", "coupang", "delivery-hero", "gitlab", "toyota"]:
+        for logo in ["amazon", "arm", "blue-origin", "coupang", "delivery-hero", "gitlab", "medtronic", "toyota"]:
             self.assertTrue(os.path.exists(os.path.join(ROOT, "css", "logos", logo + ".svg")), logo)
         self.assertTrue(os.path.exists(os.path.join(ROOT, "css", "logos", "dawn.png")))
         self.assertIn("used with permission of dawn aerospace", read("css", "logos", "README.md").lower())

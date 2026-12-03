@@ -1,4 +1,12 @@
-principles 961aa456a8435f01a1a669d63de8b7f415923cef
+principles 0daeadd59b47ffe1206f2656bfe6a5914fe4a5d7
 
-preamble updates:
-  usmc
+new companies:
+  medtronic (empty questions; inherits the fixed bank via facets)
+alias updates from upstream terms:
+  medtronic/act-boldly: +['bold experimentation', 'think big']
+  medtronic/compete-to-win: +['win through customer value', 'customer obsession', 'push the boundary']
+  medtronic/move-with-speed-and-decisiveness: +['decisive collaboration', 'bias for action', 'break down silos']
+  medtronic/foster-belonging: +['inclusive participation', 'belonging']
+  medtronic/deliver-results-the-right-way: +['accountable and ethical delivery', 'deliver results', 'ethical boundaries', 'highest standards']
+further reading updates:
+  medtronic

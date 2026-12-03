@@ -255,6 +255,19 @@ class PreambleSyncTest(unittest.TestCase):
 TRAITS_URL = "https://www.mcjrotc.marines.mil/About/Leadership-Traits/"
 
 
+class ItemForTest(unittest.TestCase):
+    """item is a singular label in picker copy, not the set title."""
+
+    def test_a_leadership_principles_set_uses_the_singular(self):
+        self.assertEqual("Leadership principle", sync.item_for("Leadership Principles"))
+
+    def test_arm_keeps_its_10x_factor_label(self):
+        self.assertEqual("10x factor", sync.item_for("10x Mindset"))
+
+    def test_a_mindset_set_uses_principle(self):
+        self.assertEqual("principle", sync.item_for("The Medtronic Mindset"))
+
+
 class ReadingSyncTest(unittest.TestCase):
     """Further reading is the teaching catalog's blog list, copied as-is."""
 

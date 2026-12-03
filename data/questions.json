@@ -157,6 +157,16 @@
         "d1f57bda",
         "9a765043"
       ]
+    },
+    "ethical-boundaries": {
+      "ids": [
+        "56a6c05d",
+        "1b18edc9",
+        "8f526f73",
+        "e4e4c7c1",
+        "6ba06d3b",
+        "7c9d51e2"
+      ]
     }
   },
   "companies": [
@@ -4318,6 +4328,132 @@
           "title": "Commandant's Professional Reading List, Lejeune Leadership Institute",
           "url": "https://www.usmcu.edu/Academic-Programs/Lejeune-Leadership-Institute/LLI-Professional-Reading-List/",
           "note": "The institute page that hosts the current list and the archive."
+        }
+      ]
+    },
+    {
+      "id": "medtronic",
+      "name": "Medtronic",
+      "set": "The Medtronic Mindset",
+      "source": "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/employee-support-services/careers/mdt-internships-rotations-overview-brochure-fy23.pdf",
+      "howTo": [
+        "Pick two or three questions per assigned principle.",
+        "Prefer tell-me-about-a-time over opinion questions.",
+        "Probe with STAR: Situation, Task, Action (what you did), Result (measure it).",
+        "Items marked Manager are aimed at people-manager candidates."
+      ],
+      "examples": false,
+      "item": "principle",
+      "principles": [
+        {
+          "id": 11001,
+          "slug": "act-boldly",
+          "name": "Act Boldly",
+          "aliases": [
+            "act boldly",
+            "bold experimentation",
+            "think big"
+          ],
+          "kind": "lp",
+          "questions": [],
+          "facets": [
+            "think-big"
+          ]
+        },
+        {
+          "id": 11002,
+          "slug": "compete-to-win",
+          "name": "Compete to Win",
+          "aliases": [
+            "compete to win",
+            "win through customer value",
+            "customer obsession",
+            "push the boundary"
+          ],
+          "kind": "lp",
+          "questions": [],
+          "facets": [
+            "customer-obsession",
+            "push-the-boundary"
+          ]
+        },
+        {
+          "id": 11003,
+          "slug": "move-with-speed-and-decisiveness",
+          "name": "Move with Speed and Decisiveness",
+          "aliases": [
+            "move with speed and decisiveness",
+            "decisive collaboration",
+            "bias for action",
+            "break down silos"
+          ],
+          "kind": "lp",
+          "questions": [],
+          "facets": [
+            "bias-for-action",
+            "break-down-silos"
+          ]
+        },
+        {
+          "id": 11004,
+          "slug": "foster-belonging",
+          "name": "Foster Belonging",
+          "aliases": [
+            "foster belonging",
+            "inclusive participation",
+            "belonging"
+          ],
+          "kind": "lp",
+          "questions": [],
+          "facets": [
+            "belonging"
+          ]
+        },
+        {
+          "id": 11005,
+          "slug": "deliver-results-the-right-way",
+          "name": "Deliver Results the Right Way",
+          "aliases": [
+            "deliver results the right way",
+            "accountable and ethical delivery",
+            "deliver results",
+            "ethical boundaries",
+            "highest standards"
+          ],
+          "kind": "lp",
+          "questions": [],
+          "facets": [
+            "deliver-results",
+            "ethical-boundaries",
+            "highest-standards"
+          ]
+        }
+      ],
+      "blog": [
+        {
+          "title": "Company Culture, Medtronic",
+          "url": "https://www.medtronic.com/en-us/our-company/careers/culture.html",
+          "note": "The published names of the Mindset."
+        },
+        {
+          "title": "The Medtronic Mindset, in Medtronic's Internships and Rotation Program brochure (PDF)",
+          "url": "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/employee-support-services/careers/mdt-internships-rotations-overview-brochure-fy23.pdf",
+          "note": "The published one-sentence wording of each norm."
+        },
+        {
+          "title": "Our Mission, Medtronic",
+          "url": "https://www.medtronic.com/en-us/our-company/mission.html",
+          "note": "The six tenets of the Mission the Mindset is meant to serve."
+        },
+        {
+          "title": "The Compass, Medtronic Code of Conduct (PDF)",
+          "url": "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/employee-support-services/communications/code-of-conduct-en.pdf",
+          "note": "The expectations for inclusion, speaking up, and ethical conduct."
+        },
+        {
+          "title": "Principles & Ethics, Medtronic",
+          "url": "https://www.medtronic.com/en-us/our-company/governance/principles-ethics.html",
+          "note": "The governance policies, conduct standards, and channels for raising concerns."
         }
       ]
     }
