@@ -202,6 +202,10 @@ def principles_sha() -> str:
 def item_for(set_name: str) -> str:
     if set_name == "10x Mindset":
         return "10x factor"
+    # A mindset is a set title, not a singular item label. "Pick a the
+    # medtronic mindset" is what happens if we singularize the title itself.
+    if set_name.endswith("Mindset"):
+        return "principle"
     words = set_name.split()
     last = words[-1]
     if last.endswith("s") and not last.endswith("ss"):
